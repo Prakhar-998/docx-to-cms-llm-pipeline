@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docx2cms"
+version = "0.2.0"
+description = "Word Q&A documents to validated CMS-ready JSON with an LLM, plus a bulk-import userscript"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Prakhar Jaiswal" }]
+requires-python = ">=3.10"
+dependencies = ["mammoth>=1.6", "google-genai>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "python-docx>=1.1"]
+
+[project.scripts]
+docx2cms = "docx2cms.cli:main"
+
+[tool.setuptools]
+packages = ["docx2cms"]

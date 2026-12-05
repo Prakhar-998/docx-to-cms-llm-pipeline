@@ -1,0 +1,29 @@
+[
+  {
+    "section": "Python Basics",
+    "hash_path": "python-basics",
+    "articles": [
+      {
+        "title": "What is a list comprehension?",
+        "hash_path": "what-is-a-list-comprehension",
+        "content": "<p>A <b>list comprehension</b> builds a list from an iterable in one expression.</p>[CODE]squares = [x * x for x in range(5)][/CODE]"
+      },
+      {
+        "title": "What is the difference between a list and a tuple?",
+        "hash_path": "what-is-the-difference-between-a-list-and-a-tuple",
+        "content": "<table><tr><th>List</th><th>Tuple</th></tr><tr><td>Mutable</td><td>Immutable</td></tr><tr><td>[1, 2]</td><td>(1, 2)</td></tr></table>"
+      }
+    ]
+  },
+  {
+    "section": "SQL",
+    "hash_path": "sql",
+    "articles": [
+      {
+        "title": "What does GROUP BY do?",
+        "hash_path": "what-does-group-by-do",
+        "content": "<p>It groups rows that share values so aggregates run per group.</p><ul><li>COUNT</li><li>SUM</li><li>AVG</li></ul>"
+      }
+    ]
+  }
+]
